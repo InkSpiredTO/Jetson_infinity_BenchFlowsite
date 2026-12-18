@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Bench Flow develops standard laboratory robots for faster, safer, more controlled science."
+    />
+    <title>Bench Flow — Robots for science labs</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Bench Flow home">
+        <span>BenchFl</span>
+        <span class="brand-robot" aria-hidden="true">
+          <i></i><b></b><i></i>
+        </span>
+        <span>w</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="#benefits">Benefits</a>
+        <a href="#technology">Technology</a>
+        <a href="#feature">Features</a>
+      </nav>
+      <a class="header-cta" href="#contact">Talk to us</a>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-inner">
+          <p class="kicker">Standard laboratory robotics</p>
+          <h1>
+            Bench
+            <span class="hero-robot" aria-hidden="true"><i></i><b></b><i></i></span>
+            Flow
+          </h1>
+          <p class="tagline">Robots for science labs</p>
+          <p class="hero-copy">
+            Faster with automation. Better control. Safer for lab technicians
+            and scientists.
+          </p>
+          <a class="button button-light" href="#technology">Explore the platform</a>
+        </div>
+      </section>
+
+      <section class="benefits" id="benefits">
+        <div class="section-title">
+          <p class="kicker">One platform</p>
+          <h2>Built for the work<br />around the experiment.</h2>
+        </div>
+        <div class="benefit-grid">
+          <article>
+            <span>01</span>
+            <h3>Faster</h3>
+            <p>Repeat work with automation and spend less time on routine handling.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Better control</h3>
+            <p>Bring consistency and visibility to repeatable laboratory workflows.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Safer</h3>
+            <p>Keep technicians and scientists further from repetitive or hazardous tasks.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="market dark-section">
+        <div>
+          <p class="kicker">Market opportunity</p>
+          <h2>Designed for a network of laboratory users.</h2>
+        </div>
+        <div class="market-list">
+          <span>Pharmaceutical companies</span>
+          <span>University laboratories</span>
+          <span>Government laboratories</span>
+          <span>Independent laboratories</span>
+        </div>
+      </section>
+
+
+      <section class="competition">
+        <div class="competition-heading">
+          <p class="kicker">Competition</p>
+          <h2>Bench Flow combines the capabilities the deck identifies.</h2>
+        </div>
+        <div class="comparison" role="table" aria-label="Competitive comparison">
+          <div class="comparison-row comparison-head" role="row">
+            <span role="columnheader">Platform</span>
+            <span role="columnheader">Under $10k</span>
+            <span role="columnheader">Computer vision</span>
+            <span role="columnheader">Container tagging</span>
+          </div>
+          <div class="comparison-row" role="row">
+            <strong role="rowheader">Opentrons</strong><span>—</span><span>—</span><span>—</span>
+          </div>
+          <div class="comparison-row" role="row">
+            <strong role="rowheader">TECAN</strong><span>—</span><span>—</span><span>—</span>
+          </div>
+          <div class="comparison-row" role="row">
+            <strong role="rowheader">Hamilton</strong><span>—</span><span>—</span><span>—</span>
+          </div>
+          <div class="comparison-row bench-row" role="row">
+            <strong role="rowheader">Bench Flow</strong><span>✓</span><span>✓</span><span>✓</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="technology dark-section" id="technology">
+        <div class="technology-heading">
+          <p class="kicker">How it works</p>
+          <h2>Voice, vision, language, and motion.</h2>
+        </div>
+        <div class="pipeline" aria-label="Bench Flow technology pipeline">
+          <div class="pipeline-node"><span>01</span><strong>Speech</strong></div>
+          <div class="pipeline-arrow">→</div>
+          <div class="pipeline-node"><span>02</span><strong>Transcription</strong><small>Whisper</small></div>
+          <div class="pipeline-arrow">→</div>
+          <div class="pipeline-node"><span>03</span><strong>NLP</strong><small>NLTK</small></div>
+          <div class="pipeline-arrow">→</div>
+          <div class="pipeline-node"><span>04</span><strong>Computer vision</strong><small>Teachable Machine</small></div>
+          <div class="pipeline-arrow">→</div>
+          <div class="pipeline-node"><span>05</span><strong>Robotic components</strong><small>Jetson</small></div>
+        </div>
+      </section>
+
+
+      <section class="tm-demo" id="demo">
+        <div class="tm-demo-copy">
+          <p class="kicker">Interactive computer vision</p>
+          <h2>Test an image model.</h2>
+          <p>Upload an image to run the Teachable Machine model directly in your browser.</p>
+          <label for="image-upload" class="button button-light">Choose image</label>
+          <input id="image-upload" type="file" accept="image/*" hidden />
+        </div>
+        <div class="tm-demo-output">
+          <div id="image-container" aria-label="Uploaded image preview"></div>
+          <div id="label-container" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <p class="kicker">Start a conversation</p>
+        <h2>Put better workflows<br />on the bench.</h2>
+        <a class="button button-light" href="">Contact Bench Flow</a>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand footer-brand" href="#top">
+        <span>BenchFl</span>
+        <span class="brand-robot" aria-hidden="true"><i></i><b></b><i></i></span>
+        <span>w</span>
+      </a>
+      <span>© 2026 Bench Flow</span>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest/dist/tf.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@latest/dist/teachablemachine-image.min.js"></script>
+    <script type="text/javascript">
+      const MODEL_URL = "https://teachablemachine.withgoogle.com/models/OABq_3oJo/";
+      let model, labelContainer, maxPredictions, modelLoadPromise;
+
+      async function init() {
+        if (model) return;
+        if (modelLoadPromise) return modelLoadPromise;
+        modelLoadPromise = tmImage.load(MODEL_URL + "model.json", MODEL_URL + "metadata.json").then((loadedModel) => {
+          model = loadedModel;
+          maxPredictions = model.getTotalClasses();
+          labelContainer = document.getElementById("label-container");
+          labelContainer.innerHTML = "";
+          for (let i = 0; i < maxPredictions; i++) {
+            labelContainer.appendChild(document.createElement("div"));
+          }
+        }).finally(() => { modelLoadPromise = null; });
+        return modelLoadPromise;
+      }
+
+      async function predict(image) {
+        const prediction = await model.predict(image);
+        for (let i = 0; i < maxPredictions; i++) {
+          labelContainer.childNodes[i].textContent =
+            prediction[i].className + ": " + prediction[i].probability.toFixed(2);
+        }
+      }
+
+      document.getElementById("image-upload").addEventListener("change", async (event) => {
+        const [file] = event.target.files;
+        if (!file) return;
+        labelContainer = document.getElementById("label-container");
+        labelContainer.textContent = "Loading model...";
+        try { await init(); } catch (error) {
+          labelContainer.textContent = "Unable to load the model.";
+          console.error(error);
+          return;
+        }
+        const imageURL = window.URL.createObjectURL(file);
+        const image = new Image();
+        image.alt = "Uploaded image";
+        image.onload = async () => {
+          document.getElementById("image-container").replaceChildren(image);
+          try { await predict(image); } catch (error) {
+            labelContainer.textContent = "Unable to classify this image.";
+            console.error(error);
+          } finally { window.URL.revokeObjectURL(imageURL); }
+        };
+        image.onerror = () => {
+          labelContainer.textContent = "Unable to read this image.";
+          window.URL.revokeObjectURL(imageURL);
+        };
+        image.src = imageURL;
+      });
+    </script>
+  </body>
+</html>
